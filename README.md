@@ -1,2 +1,2 @@
 # prawinkihsore066aiml
-just created to owe one repo.
+just created to own one repo.
